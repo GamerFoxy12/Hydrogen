@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "app": {
     "path": "releases/Hydrogen.exe",
-    "sha256": "282E9EED311CFD029F28064B3BB080436A1BBFA7A2B22024DFC080F08C600E83"
+    "sha256": "92926D58D1F732E94F3B251023696FD05F6CEB20D5BDBF5E3ACE5575F46C9977"
   },
   "dependencies": {
     "path": "releases/dependencies.zip"
